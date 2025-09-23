@@ -1,5 +1,8 @@
-flask
-torch
-torchvision
-Pillow
-numpy
+fastapi==0.109.0
+uvicorn[standard]==0.23.2
+torch>=2.1.0
+torchvision>=0.16.0
+torchxrayvision>=0.0.43
+pillow>=10.0.0
+numpy>=1.25.0
+opencv-python
