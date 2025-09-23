@@ -6,3 +6,4 @@ torchxrayvision>=0.0.43
 pillow>=10.0.0
 numpy>=1.25.0
 opencv-python
+python-multipart
